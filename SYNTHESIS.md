@@ -31,7 +31,7 @@ their cost, and treat negative results as results. Retries get new identities.
 - `Adaptive_Router@06f1d55:RESEARCH_ENDPOINT_2026-09-22.md` "Conditions for reopening"; `BUILD_HISTORY.md` Standing rules 1, 16
 - Decision: D-0003
 
-### S-07 · A model condition must beat a code-only floor
+### S-07 · A model condition must beat a code-only floor — CONTESTED (2026-11-22)
 Both lines now run a condition with no model: a program written by someone who
 knows the task format, seeing only what the agents see. EvoLab states the rule
 directly: a model condition is worth its compute only where it beats this
@@ -51,6 +51,26 @@ in both repos), following a suggestion made in the hub conversation on
 - `evolab@ac36da7:CODE_ONLY_CONDITION_AMENDMENT_0_1_G.md`; `collective_runs/SCRIPTED_DEVELOPMENT_RESULTS_20261117.md`
 - `Adaptive_Router@dcecd34:README.md` "Planned jobs V3"; `FAST_PATH_PLANNED_V3_PLAN.md`; `code_only_v1_scores.json`
 - Decision: D-0009
+
+**Further Router evidence (2026-11-22, D-0021).** On real data (the owner's
+Monzo export, 1,934 test transactions), a code-only lookup table got 84.6%,
+models alone 63.6%, and code first with the race for new merchants 94.9%. A
+model was needed for 3% to 16% of transactions. The Router's bounded claim at
+its pause: write the job as code once, and keep models for what is new.
+- `Adaptive_Router@2e46cee:RESEARCH_PAUSE_2026-11-21.md`; `REAL_BANK_V1_PLAN.md`; `real_bank_v1_summary.json`
+
+**New evidence (2026-11-22), contesting the EvoLab half of this entry (D-0018).**
+EvoLab's causal-1.6 design (branch `codex/causal-1-3-development`) has no
+code-only condition, and that branch does not contain amendment 0.1-G.
+Observed: 1.6 discloses the numeric probability model to every agent, and its
+reasoning experiment gives every condition the same fixed packet. It scores
+each report's squared distance from the exact posterior given the acquired
+evidence. That posterior is used only as an offline diagnostic.
+Interpretation: in 1.6 the code-only answer is known in advance, and EvoLab
+treats it as a ceiling to measure distance from, not a floor to beat. That is
+a different use of code than the Router's. Whether "both lines require a model
+condition to beat code" still holds for EvoLab is for Peter to decide.
+- `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md` "Questions and comparisons", "Scores and interpretation"
 
 ## 2. Connections
 
@@ -119,7 +139,7 @@ configuration has no deterministic arm".
 - `evolab@ac36da7:CODE_ONLY_CONDITION_AMENDMENT_0_1_G.md`; `collective_runs/SCRIPTED_DEVELOPMENT_RESULTS_20261117.md`
 - Decision: D-0010
 
-### S-09 · Model agreement: a reliable label in the Router, the weakest condition in EvoLab
+### S-09 · Model agreement: a reliable label in the Router, the weakest condition in EvoLab — CONTESTED (2026-11-22)
 Observed (Router): unanimous agreement among five racing models from several
 providers is stored as a gate example. No stored request example was wrong in
 timing V1, timing V2 or the majority follow-up. Exception: in jobs V2, three
@@ -137,6 +157,24 @@ B0, because B0 excludes mixed models.
 - `Adaptive_Router@dcecd34:README.md` "Timing V1", "Timing V2", "Jobs V2", "Planned jobs V2" follow-up 1
 - `evolab@b303534:collective_runs/CAUSAL_V11…V14_DEVELOPMENT_RESULTS_*.md`; `CAUSAL_V15_PARTIAL_RESULTS_20261117.md`
 - Decision: D-0012
+
+**CONTESTED (2026-11-22, D-0017).** EvoLab's 1.5 diagnostic audit gives a third
+explanation, larger than either above. Its independent comparators were starved
+of evidence by how the budget was split. Of 36 independent investigator and
+synthesiser episodes on the four completed routed tasks, 17 budgets could not
+cover the registry plus one active item. 35 ended with an exact posterior of
+0.20 for every candidate. In those runs the vote averaged near-empty evidence;
+it did not aggregate a quarter each. EvoLab concludes that the measured
+contrast "cannot establish a pure communication benefit".
+The interpretation above is therefore incomplete for EvoLab's 1.1–1.5 results.
+The Router side stands, and now has more support: in the reading-fixes run,
+answers flagged by racer disagreement were right 3 times in 17, against 135 in
+143 unflagged (descriptive).
+What would settle it: causal-1.6 gives every voter the same complete packet
+from one model. Once run, it tests agreement with complete information and no
+model diversity.
+- `evolab@dd8a47d:collective_runs/CAUSAL_V15_DIAGNOSTIC_REPORT_20261119.md` "Why the independent comparators were so weak"
+- `Adaptive_Router@2e46cee:README.md` "Reading fixes on the hard jobs"
 
 ## 4. Shared open problems
 
@@ -156,6 +194,13 @@ oracle-assigned bands still did not reliably order single-agent loss
 On causal-1.0, a script cleared every band at minimum cost (S-07). Structural
 cost does not by itself make a task hard for models or for code.
 - `evolab@b303534:collective_runs/CAUSAL_V14_DEVELOPMENT_RESULTS_20261117.md`
+Refined 2026-11-22 (D-0020): the only signal either line has validated against
+correctness is measured *after* exposure. In the Router, racer disagreement
+flagged 14 of 22 wrong answers: 3/17 flagged answers were right, against 135/143
+unflagged (one descriptive run, hard jobs). EvoLab logs each investigator's
+report but has not scored disagreement as a signal. S-06's pre-exposure problem
+is unchanged.
+- `Adaptive_Router@2e46cee:README.md` "Reading fixes on the hard jobs"
 
 ### S-10 · Neither line has a cost unit that captures what a condition can do
 Observed (EvoLab): under equal provider tokens, the single agent spent 75.3% of
@@ -169,6 +214,15 @@ experiment needs one fixed before generation.
 - `evolab@b303534:collective_runs/CAUSAL_V14_ACQUISITION_AUDIT_20261117.md` §1
 - `Adaptive_Router@dcecd34:README.md` "Planned jobs V2" follow-ups 1, 4, 6
 - Decision: D-0013
+Refined 2026-11-22 (D-0019): EvoLab's 1.6 design drops token matching. Every
+condition gets the same cap (30,000 tokens, at most seven requests), and actual
+tokens, calls and dollars must be reported beside scores: "an equal-budget-cap
+comparison, not equal realized compute". The Router reports calls, time and
+cost for each arm. Its hard-jobs run cost $12.90 against a $6 estimate, mostly
+the planning router. Both lines now report realised cost instead of matching on
+it. There is still no unit they share.
+- `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md` "Explicit stopping and resource accounting"
+- `Adaptive_Router@2e46cee:README.md` "Hard jobs"
 
 ## 5. Candidate joint experiments
 
@@ -179,3 +233,6 @@ None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-001
 - 2026-11-17: S-01 to S-06 created (first review, main branches only).
 - 2026-11-18: S-07, S-08, S-09, S-10 added. S-05 marked CONTESTED. S-06 refined.
   Review widened to active work branches.
+- 2026-11-22: S-07 and S-09 marked CONTESTED, with new evidence added beneath
+  the original text. S-06 and S-10 refined. S-07 gained Router real-data
+  evidence. No new entries.

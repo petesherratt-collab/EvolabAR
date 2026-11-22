@@ -99,3 +99,39 @@ Source: evolab@b303534 causal-1.3, 1.4, 1.5 (partial) results. Adaptive_Router@e
 Change: Condition (a) of D-0007 is now met: single-agent mean loss was 0.212, 0.505 and 0.246 (partial). Condition (b) is now S-10. The Router runs multi-provider collectives, but all of them remote.
 Waiting for: a separately reviewed protocol, outside B0, that fixes a cost unit (S-10) and separates information partition from model diversity (S-09). No proposal is filed this review.
 Synthesis effect: None.
+
+## D-0017 · 2026-11-22 · ADMIT (contests S-09)
+Source: evolab@dd8a47d (branch codex/causal-1-3-development) collective_runs/CAUSAL_V15_DIAGNOSTIC_REPORT_20261119.md. Adaptive_Router@2e46cee (main) README.md "Reading fixes on the hard jobs".
+Change: EvoLab found its independent comparators starved by budget fragmentation: 17/36 budgets could not cover registry plus one item, and 35/36 ended at a uniform posterior. The Router found racer disagreement flags wrong answers (3/17 flagged right against 135/143 unflagged; descriptive).
+Cross-line link: Weakens S-09's interpretation, which named only information partition and model diversity. The EvoLab half of the agreement contrast mostly measured near-empty evidence.
+Synthesis effect: S-09 marked CONTESTED. Original text kept, new evidence beneath. Peter to decide whether to revise it to the Router-side claim plus the pending causal-1.6 test, or retire it.
+
+## D-0018 · 2026-11-22 · ADMIT (contests S-07)
+Source: evolab@dd8a47d CAUSAL_1_6_DEVELOPMENT_DESIGN.md. evolab@4f875b9 (main, PR #1 merged 2026-11-21) contains amendment 0.1-G; the 1.6 branch does not.
+Change: EvoLab's newest prospective design has no code-only condition. It discloses the numeric probability model and measures each report's distance from the exact acquired-evidence posterior as a diagnostic.
+Cross-line link: Weakens S-07's claim that both lines treat code as a floor a model condition must beat. In 1.6, EvoLab treats code's answer as a known ceiling.
+Synthesis effect: S-07 marked CONTESTED on its EvoLab half. The Router half stands and is strengthened by D-0021.
+
+## D-0019 · 2026-11-22 · ADMIT (refines S-10)
+Source: evolab@dd8a47d CAUSAL_1_6_DEVELOPMENT_DESIGN.md "Explicit stopping and resource accounting". Adaptive_Router@2e46cee README.md "Hard jobs".
+Change: EvoLab moved from token matching to equal caps plus reported actuals. The Router reports per-arm calls, time and cost; its hard-jobs run overran its estimate ($12.90 against $6).
+Cross-line link: Both lines now report realised cost beside scores. A joint protocol could adopt that convention, but there is still no shared unit.
+Synthesis effect: S-10 refined. No new entry.
+
+## D-0020 · 2026-11-22 · ADMIT (refines S-06)
+Source: Adaptive_Router@2e46cee README.md "Reading fixes on the hard jobs".
+Change: Racer disagreement predicted error in one descriptive Router run.
+Cross-line link: EvoLab records per-investigator reports but has never scored their disagreement as a signal. This is the only validated difficulty or error signal in either line, and it comes after exposure.
+Synthesis effect: S-06 refined. No new entry.
+
+## D-0021 · 2026-11-22 · ADMIT (adds evidence to S-07)
+Source: Adaptive_Router@2e46cee RESEARCH_PAUSE_2026-11-21.md; REAL_BANK_V1_PLAN.md; real_bank_v1_summary.json.
+Change: On the owner's real transactions: code-only table 84.6%, models only 63.6%, hybrid 94.9%.
+Cross-line link: This is the first code-only floor result on real, unseen data in either line. It bears on how EvoLab should read model value on templated synthetic tasks (S-07, S-08).
+Synthesis effect: Router evidence added to S-07.
+
+## D-0022 · 2026-11-22 · REJECT
+Source: Adaptive_Router@2e46cee RESEARCH_PAUSE_2026-11-21.md "What would restart it" (names "a forecasting or paper-trading log scored against what actually happened"). evolab@4f875b9 README.md and evolutionary_lab/.
+Change: Candidate: EvoLab's evolutionary strategy lab could supply the repeating, checkable task the Router needs to restart.
+Failed test: 4 (Bounded). The lab uses synthetic market data and virtual capital only, and its README rules out live data. Making the connection work would mean inflating it into a real feed. The Router's pause note also says further synthetic benchmarks would only refine made-up results.
+Synthesis effect: None.

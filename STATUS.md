@@ -1,34 +1,35 @@
 # Status
 
-**Reviewed:** 2026-11-18 · evolab main@111c4f4, codex/causal-1-3@b303534, ccr-23487558@ac36da7 · Adaptive_Router main@e43e950, ccr-29a53f53@8d519c5, ccr-23487558@dcecd34
+**Reviewed:** 2026-11-22 · evolab main@4f875b9, codex/causal-1-3@dd8a47d · Adaptive_Router main@2e46cee, ccr-23487558@bc24f95
 
-**Heading:** Both lines now use a code-only floor. Joint work is moving towards the question of where reading by a model beats code written by someone who knows the format. Confidence medium. Last prediction: HIT, but invalid as a test (the event predated it; the first review read `main` only).
+**Heading:** The lines are moving apart again. The Router is paused awaiting a real repeating task; EvoLab is isolating communication with code's answer known in advance. Confidence medium. Last prediction (H-002): MISS. Record so far: 1 invalid hit, 1 miss.
 
 ## Needs your decision
-1. **CONTESTED S-05.** EvoLab's amendment 0.1-G added a deterministic condition (`scripted_code`, loss 0 at minimum cost on causal-1.0). Retire S-05 into S-07, or revise it to "B0's frozen evaluation configuration has no deterministic arm"?
-2. **BALANCE: EvoLab's collective question is being read in Router terms.** S-07 and S-08 frame EvoLab mainly as an arena for "model vs code". EvoLab's most consistent result is not used anywhere in the synthesis: communication beat independent synthesis in every version (+0.078, +0.175, +0.262, +0.130, +0.472 partial). S-09 uses EvoLab's vote result but not this one. The code-only amendment in `evolab` was written by a Router-side session.
-3. **Project instructions are out of date.** They describe the Router as closed and quiet. It reopened on 2026-11-15 with the fast path (local authority still closed), merged to `main` on 2026-11-17. The hub now also tracks unmerged work branches. Confirm that is wanted.
-- No new proposals. HOLD D-0016 (mixed collective) is not yet resolvable.
+1. **CONTESTED S-09 (agreement).** EvoLab's 1.5 diagnosis shows its independent vote was starved of evidence (35/36 isolated episodes ended at a uniform posterior), so the hub's reading of that contrast was incomplete. Revise S-09 to the Router-side claim plus the pending 1.6 test, or retire it?
+2. **CONTESTED S-07 (code-only floor).** EvoLab's causal-1.6 has no code-only arm. It uses the exact posterior as a ceiling to measure distance from. Keep S-07 as Router-only method, or reword it to cover both uses of code?
+3. **CONTESTED S-05 (carried from 2026-11-18).** Retire into S-07, or narrow?
+4. **Correction to the 2026-11-18 BALANCE flag.** It cited "communication beat independent synthesis in every version" as EvoLab's under-used result. EvoLab's own diagnosis says that contrast mixes communication with shared access and budget fragmentation. The flag overstated it. No BALANCE flag this review: EvoLab's 1.6 is framed in its own terms, and the Router's evidence still constrains S-07 and S-10.
+5. **Carried:** the project instructions still describe the Router as closed. Its fast-path line is now *paused*, not closed, with restart conditions in `RESEARCH_PAUSE_2026-11-21.md`. Do you want the hub to keep tracking unmerged branches?
+- No new proposals. HOLD D-0016 (mixed collective) is not resolvable: the Router is paused and 1.6 uses one model.
 
 ## Admitted this review
-- D-0009 → S-07 A model condition must beat a code-only floor (both lines)
-- D-0010 → S-05 marked CONTESTED
-- D-0011 → S-08 Router's unseen-text method as a gate for EvoLab's next generator
-- D-0012 → S-09 Agreement: reliable in the Router, weakest in EvoLab
-- D-0013 → S-10 No shared cost unit
-- D-0014 → S-06 refined (bands still do not order behaviour)
+- D-0017 → S-09 CONTESTED (EvoLab comparators starved; Router disagreement flag)
+- D-0018 → S-07 CONTESTED on its EvoLab half (1.6 uses code as ceiling)
+- D-0019 → S-10 refined (both lines now report realised cost)
+- D-0020 → S-06 refined (only validated signal is post-exposure disagreement)
+- D-0021 → S-07 Router real-data evidence (code 84.6%, models 63.6%, hybrid 94.9%)
 
 ## Rejected this review
-- D-0015 "Both lines' setbacks are harness scheduling": fails test 1 (Cross-line)
+- D-0022 "EvoLab's trading lab as the Router's restart task": fails test 4 (Bounded); it is synthetic-only and rules out live data
 
 ## Line-only activity
-- EvoLab: causal-1.1 to 1.4 development runs, none passing the gates. The 1.4 acquisition audit; 1.5 interrupted at 7/9 tasks ($2.49), with gate 6 unreachable and no retry. Unmerged.
-- Router: fast-path line from 2026-11-15: timing V1/V2, jobs V1/V2, planned jobs V1–V3, ceiling arm, isolation fixes, long streams, two-model learning roster. V3 primary not supported on time. Merged to main 2026-11-17 apart from the V3 branch.
+- EvoLab: 1.5 diagnostic audit (offline). Causal-1.6 designed, frozen and audited offline. Bounded pilot launcher with a $5 cap prepared but **not authorised** (your call, in EvoLab). Code-only amendment merged to main (PR #1).
+- Router: write-once replaced step planning (V3 supported; V2 and hard jobs not). Repair and reading-fixes runs. Real bank task. `ask_statement.py` and PDF statement tools. Line paused 2026-11-21. Bank-statement examples on an unmerged branch.
 
 ## Synthesis size and balance
-- Entries: Shared method 4 · Connections 2 · Tensions 2 · Open problems 2 · Joint experiments 0 (total 10; +4)
+- Entries: Shared method 4 · Connections 2 · Tensions 2 · Open problems 2 · Joint experiments 0 (total 10; ±0). Contested: S-05, S-07, S-09.
 - Entries citing EvoLab 10/10 · Router 10/10
-- Admissions over the last 2 reviews: 6 + 5 (plus 1 refinement), all drawing on both lines
+- Admissions over the last 3 reviews: 6 · 5 · 0 new (5 updates, 1 reject)
 - Proposals hosted: EvoLab 0 · Router 0
-- Source vs arena: EvoLab is source in S-04. The Router is source in S-05 and S-08 (EvoLab is the arena). S-07 came from a single session working both repos. The rest are shared.
-- Note: the hub is no longer independent of the work it reviews (S-07 provenance).
+- Source vs arena: unchanged. Contested entries are where Router framing met EvoLab's own redesign.
+- A git repo for the hub now exists: github.com/petesherratt-collab/EvolabAR. This folder is a plain copy.

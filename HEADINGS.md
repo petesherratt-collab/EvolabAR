@@ -29,3 +29,17 @@ Append-only. Each review scores the previous prediction before writing a new hea
 **Prediction:** By the next review, EvoLab commits a generator version whose acceptance audit rejects tasks that `scripted_code`, or a stronger script, already solves.
 
 **What would change it:** EvoLab pays for another development run on a generator that has not been checked against `scripted_code`. Or the Router's next work moves away from reading steps, for example to cheaper learning rosters only.
+
+## H-003 · 2026-11-22
+
+**Previous prediction (H-002):** EvoLab commits a generator version whose acceptance audit rejects tasks `scripted_code` already solves. **Scored MISS.** Causal-1.6 went the other way. It disclosed the numeric probability model, separated reasoning from acquisition, and has no code-only gate (D-0018). This says H-002 over-read a convergence that came from a single session working both repos. EvoLab's own line moved to isolating its own question.
+
+**Heading:** Interpretation. The lines are moving apart again. The Router has paused with a bounded claim (write the job as code once, keep models for what is new) and will not restart without a real task that repeats. EvoLab is isolating communication under identical evidence, with code's answer known in advance as a ceiling. No joint front is active. For now the hub mainly holds constraints and corrections (S-07, S-09 contested).
+
+**Basis:** D-0017, D-0018, D-0019, D-0021, D-0022; S-07, S-09, S-10.
+
+**Confidence:** Medium. The Router's pause note is explicit. EvoLab's 1.6 pilot is prepared but unauthorised, so its direction is set but its result is unknown.
+
+**Prediction:** By the next review, no new Router experiment plan is frozen. Only tools or examples are added.
+
+**What would change it:** The Router restarts on a real repeating task. Or 1.6 pilot results show a communication effect under identical packets, which would make S-09 a live joint question.
