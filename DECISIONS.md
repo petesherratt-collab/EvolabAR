@@ -135,3 +135,28 @@ Source: Adaptive_Router@2e46cee RESEARCH_PAUSE_2026-11-21.md "What would restart
 Change: Candidate: EvoLab's evolutionary strategy lab could supply the repeating, checkable task the Router needs to restart.
 Failed test: 4 (Bounded). The lab uses synthetic market data and virtual capital only, and its README rules out live data. Making the connection work would mean inflating it into a real feed. The Router's pause note also says further synthetic benchmarks would only refine made-up results.
 Synthesis effect: None.
+
+## D-0023 · 2026-12-02 · ADMIT (adds evidence to contested S-09)
+Source: Adaptive_Router@51900b2 (main, PR #21) FAST_PATH_AGREEMENT_V1_PLAN.md; fast_path_agreement_v1_analysis.json; FAST_PATH_FLAG_FALLBACK_V1_PLAN.md; BUILD_HISTORY.md "Flag fallback V1"; FINDINGS_2026-11-25.md.
+Change: Serving the first answer two racers agree on, with no program, gave +1.25 points over the race (144/160, not significant) at 1.24 times its time. A majority re-decision of flagged answers added no accuracy. Both descriptive, on reused V6 jobs.
+Cross-line link: Narrows the Router side of S-09. Agreement works as a check and a flag, not as a way of combining answers that raises accuracy. That bears on how any joint agreement condition, including EvoLab's independent vote, would be read.
+Synthesis effect: Evidence added beneath S-09. Claim not rewritten; S-09 stays CONTESTED for Peter's decision. EvoLab framing of the vote as a communication comparator kept explicit.
+
+## D-0024 · 2026-12-02 · ADMIT (refines S-06)
+Source: Adaptive_Router@51900b2 FAST_PATH_PHASE_C_V1_PLAN.md; fast_path_phase_c_v1_analysis.json "uncertainty".
+Change: First prospective reading of the disagreement flag: unflagged 154/155 right; 5 of 160 flagged, 3 of those right.
+Cross-line link: S-06 names post-exposure disagreement as the only validated error signal in either line. This moves the unflagged half of that claim from descriptive to prospective. EvoLab still has not scored investigator disagreement.
+Synthesis effect: S-06 refined. No new entry.
+
+## D-0025 · 2026-12-02 · HOLD
+Source: Adaptive_Router@51900b2 RESEARCH_PAUSE_2026-11-21.md (restart note); ROADMAP.md Phase D; FINDINGS_2026-11-25.md "Real data". The task itself lives in petesherratt-collab/change-signals, which this hub does not track.
+Change: The Router restarted on 2026-11-25 on a real repeating task: daily labelling of changes on 51 company web pages. Step A ("is it cosmetic?") runs on the fast path; step B ("buy, sell or irrelevant?") is raced and decided by majority. A frozen criterion is read on 2027-01-05.
+Cross-line link (candidate): step B is the first Router task with no reference answer, the opposite of EvoLab's exact oracle (S-04). Its code share would also be a second real-data reading for S-07.
+Waiting for: the 2027-01-05 criterion read. Until then this is a plan with a frozen criterion, not a result.
+Synthesis effect: None.
+
+## D-0026 · 2026-12-02 · REJECT
+Source: Adaptive_Router@51900b2 FINDINGS_2026-11-25.md "Checking is not proof"; write_once.py, fast_path.py (probation).
+Change: Every newly adopted program is re-checked against a race for its first 10 answers and dropped on the first disagreement. A planted bug was caught after one wrong answer.
+Failed test: 1 (Cross-line). EvoLab adopts no programs, and the principle is already covered by S-02.
+Synthesis effect: None.

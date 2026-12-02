@@ -1,10 +1,11 @@
-reviewed: 2026-11-22
+reviewed: 2026-12-02
 # Tracks main plus active work branches. Unmerged branches are cited by branch name in DECISIONS.md.
 evolab main 4f875b963a6e5ae6fbac65bb55cf4b84e3218721
 evolab codex/causal-1-3-development dd8a47d2d5f2db256820c909a2eb104e84704e13
 evolab ccr-23487558-3yzwx4 ac36da70b488fc2187579c73838adfca5e99182c  # merged into main via PR #1
-adaptive_router main 2e46ceee53f9b6edf132b018feaf11dc089b7996
-adaptive_router ccr-23487558-3yzwx4 bc24f95cb8887e74389940b4e291527790862bb9
+adaptive_router main 51900b27640c2cd1013538de968650d8c2574826
+adaptive_router ccr-23487558-3yzwx4 4f6993f  # merged into main via PR #21
 adaptive_router ccr-29a53f53-nj6nlk 8d519c51208ee754da668dd7f467c6a4d05aeb2a
 adaptive_router experiment/verifiable-witness-routing-v1 d2174f14634bf70db155152943620842423fba4d
 # Superseded by codex/causal-1-3 (contains both): codex/causal-1-1-development 8f4b3a2, codex/causal-1-2-development dee6fee
+# Not tracked: petesherratt-collab/change-signals (the Router's real task since 2026-11-25; see D-0025)

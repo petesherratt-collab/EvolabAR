@@ -1,7 +1,7 @@
 # Synthesis: EvoLab × Adaptive Router
 
 Reflects the commits in `sources.lock` (main plus active work branches in each
-repo, from the 2026-11-18 review).
+repo; last reviewed 2026-12-02).
 Every entry cites committed files. Observed results, deterministic derivations
 and interpretations are kept separate. Interpretations are marked.
 
@@ -176,6 +176,23 @@ model diversity.
 - `evolab@dd8a47d:collective_runs/CAUSAL_V15_DIAGNOSTIC_REPORT_20261119.md` "Why the independent comparators were so weak"
 - `Adaptive_Router@2e46cee:README.md` "Reading fixes on the hard jobs"
 
+**Further Router evidence (2026-12-02, D-0023). S-09 stays CONTESTED.**
+Observed (Router, descriptive, reused V6 hard jobs): a race that served the
+first answer two models agreed on, with no program, was 144/160 right. That is
++1.25 points over the plain race, not significant, at 1.24 times its time. The
+Router's frozen test of "agreement alone gives the accuracy gain" was not met.
+It concludes that the written program, not agreement, was the source of the
+gain in race alongside V1. Re-deciding flagged answers by majority (flag
+fallback V1) got 5 of 9 right, the same 5 the program got, and added time only.
+Interpretation: in the Router, agreement now earns its place as a label for
+checking code and as a flag on answers. It has not raised accuracy as a way of
+combining answers. That narrows the Router side of the contrast above. EvoLab's
+independent vote is a comparator for its communication question, not a test of
+agreement, and nothing here changes how its 1.1–1.5 results should be read.
+Causal-1.6 is still the test that would bear on the EvoLab side.
+- `Adaptive_Router@51900b2:FAST_PATH_AGREEMENT_V1_PLAN.md`; `fast_path_agreement_v1_analysis.json`; `FINDINGS_2026-11-25.md` "What did not work"
+- `Adaptive_Router@51900b2:FAST_PATH_FLAG_FALLBACK_V1_PLAN.md`; `BUILD_HISTORY.md` "Flag fallback V1"
+
 ## 4. Shared open problems
 
 ### S-06 · No difficulty measure fixed before model exposure has been validated against model behaviour
@@ -201,6 +218,14 @@ unflagged (one descriptive run, hard jobs). EvoLab logs each investigator's
 report but has not scored disagreement as a signal. S-06's pre-exposure problem
 is unchanged.
 - `Adaptive_Router@2e46cee:README.md` "Reading fixes on the hard jobs"
+Refined 2026-12-02 (D-0024): the Router's first prospective reading of the
+flag (Phase C V1, 8 unseen shapes, 160 jobs, primary arm P): unflagged answers
+were right 154 of 155 times. Only 5 answers were flagged, and 3 of those were
+right. On unseen jobs the flag confirms that unflagged answers can be trusted.
+It fired too rarely to show that flagged answers are mostly wrong; that rests
+on the descriptive hard-jobs runs (3/17 right). The signal is still measured
+after exposure, and EvoLab has still not scored disagreement.
+- `Adaptive_Router@51900b2:FAST_PATH_PHASE_C_V1_PLAN.md`; `fast_path_phase_c_v1_analysis.json` "uncertainty"
 
 ### S-10 · Neither line has a cost unit that captures what a condition can do
 Observed (EvoLab): under equal provider tokens, the single agent spent 75.3% of
@@ -236,3 +261,6 @@ None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-001
 - 2026-11-22: S-07 and S-09 marked CONTESTED, with new evidence added beneath
   the original text. S-06 and S-10 refined. S-07 gained Router real-data
   evidence. No new entries.
+- 2026-12-02: S-09 gained Router agreement evidence (stays CONTESTED). S-06
+  refined with the first prospective flag reading. No new entries. EvoLab
+  unchanged since 2026-11-21.

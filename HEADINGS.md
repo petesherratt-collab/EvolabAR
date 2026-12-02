@@ -43,3 +43,17 @@ Append-only. Each review scores the previous prediction before writing a new hea
 **Prediction:** By the next review, no new Router experiment plan is frozen. Only tools or examples are added.
 
 **What would change it:** The Router restarts on a real repeating task. Or 1.6 pilot results show a communication effect under identical packets, which would make S-09 a live joint question.
+
+## H-004 · 2026-12-02
+
+**Previous prediction (H-003):** no new Router experiment plan frozen; only tools or examples added. **Scored MISS.** The Router restarted on 2026-11-25 and froze six plans that day (flag fallback, race alongside, agreement race, Phase C, long stream, fast adoption). Second miss in a row, and both misses under-predicted the Router. The Router moves in single-day bursts from one work session, which a two-week view of its pause note did not anticipate. The heading has now turned each review (gated → converging → apart → now). The turns follow those bursts, not changes in either line's question.
+
+**Heading:** Interpretation. The Router has a real task and is now measuring outside both repos, with nothing decisive due before 2027-01-05. EvoLab has not moved since 2026-11-21 and waits on your decision to fund the 1.6 pilot. The only live joint front is agreement and disagreement (S-06, S-09): the Router now uses agreement as a check and a flag, not as a way of combining answers, and EvoLab's 1.6 would test combination under identical evidence.
+
+**Basis:** D-0023, D-0024, D-0025; S-06, S-09.
+
+**Confidence:** Low. Two predictions in a row have missed, and both lines now depend on events outside the repos (your authorisation; a daily feed).
+
+**Prediction:** By the next review, the Router's new commits concern change-signals or `real_tasks/` and it freezes no new plan on a synthetic bench.
+
+**What would change it:** The Router returns to synthetic benches (for example, more adoption-timing runs). Or the 1.6 pilot runs and shows a communication effect under identical packets, which would make S-09 a live joint question.
