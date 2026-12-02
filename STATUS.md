@@ -9,7 +9,7 @@
 2. **CONTESTED S-07 (code-only floor), carried.** Keep as Router-only method, or reword to cover code as a ceiling too?
 3. **CONTESTED S-05, carried since 2026-11-18.** Retire into S-07, or narrow?
 4. **Decided 2026-12-02 (D-0027):** `change-signals` is now tracked read-only as Router evidence, pinned at 1bed3e4. First reviewed next time. Still open: the project instructions call the Router closed; update them when convenient.
-5. **EvoLab 1.6 pilot ($5 cap), carried.** Still unauthorised. It is the only pending event that would test the EvoLab side of S-09. Your call, in EvoLab.
+5. **An EvoLab run is paused on a provider credit limit (Peter, 2026-12-02).** It resumes at 20:30 on 2026-12-02. Nothing from it is committed yet. If it is the 1.6 pilot, S-09 may be resolvable at the next review.
 - No BALANCE flag (see below). No new proposals. HOLD D-0016 (mixed collective) is still not resolvable.
 
 ## Admitted this review
