@@ -8,4 +8,4 @@ adaptive_router ccr-23487558-3yzwx4 4f6993f  # merged into main via PR #21
 adaptive_router ccr-29a53f53-nj6nlk 8d519c51208ee754da668dd7f467c6a4d05aeb2a
 adaptive_router experiment/verifiable-witness-routing-v1 d2174f14634bf70db155152943620842423fba4d
 # Superseded by codex/causal-1-3 (contains both): codex/causal-1-1-development 8f4b3a2, codex/causal-1-2-development dee6fee
-# Not tracked: petesherratt-collab/change-signals (the Router's real task since 2026-11-25; see D-0025)
+change_signals main 1bed3e4c37c245772ebd03d7f43b1aafddcb497e  # tracked from 2026-12-02 as Router evidence (D-0027); not yet reviewed

@@ -8,7 +8,7 @@
 1. **CONTESTED S-09 (agreement), carried, with new evidence.** The Router now finds agreement adds little accuracy as a way of combining answers (+1.25 points, not significant) and works as a check and a flag. Revise S-09 to "agreement is a filter, not an aggregator, in the Router; EvoLab's side awaits 1.6", or retire it?
 2. **CONTESTED S-07 (code-only floor), carried.** Keep as Router-only method, or reword to cover code as a ceiling too?
 3. **CONTESTED S-05, carried since 2026-11-18.** Retire into S-07, or narrow?
-4. **Project instructions are now out of date in two places.** They call the Router closed; it restarted on 2026-11-25. The Router's real task lives in `change-signals`, which the hub does not track. Add it as a read-only source, or leave it out until the 2027-01-05 read (D-0025)?
+4. **Decided 2026-12-02 (D-0027):** `change-signals` is now tracked read-only as Router evidence, pinned at 1bed3e4. First reviewed next time. Still open: the project instructions call the Router closed; update them when convenient.
 5. **EvoLab 1.6 pilot ($5 cap), carried.** Still unauthorised. It is the only pending event that would test the EvoLab side of S-09. Your call, in EvoLab.
 - No BALANCE flag (see below). No new proposals. HOLD D-0016 (mixed collective) is still not resolvable.
 

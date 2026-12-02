@@ -160,3 +160,9 @@ Source: Adaptive_Router@51900b2 FINDINGS_2026-11-25.md "Checking is not proof"; 
 Change: Every newly adopted program is re-checked against a race for its first 10 answers and dropped on the first disagreement. A planted bug was caught after one wrong answer.
 Failed test: 1 (Cross-line). EvoLab adopts no programs, and the principle is already covered by S-02.
 Synthesis effect: None.
+
+## D-0027 · 2026-12-02 · SCOPE (Peter's decision)
+Source: Peter, in chat, 2026-12-02, answering STATUS item 4.
+Change: petesherratt-collab/change-signals becomes a read-only tracked source, because it is now the Router's real task (D-0025). It is read as Router evidence, not as a third line, and the hub never writes to it.
+Pinned at: change-signals@1bed3e4 (Amendment 3). Not yet reviewed; the first review of it is the next scheduled review.
+Synthesis effect: None yet. D-0025 still waits for the 2027-01-05 criterion read.
