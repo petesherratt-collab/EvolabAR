@@ -57,3 +57,17 @@ Append-only. Each review scores the previous prediction before writing a new hea
 **Prediction:** By the next review, the Router's new commits concern change-signals or `real_tasks/` and it freezes no new plan on a synthetic bench.
 
 **What would change it:** The Router returns to synthetic benches (for example, more adoption-timing runs). Or the 1.6 pilot runs and shows a communication effect under identical packets, which would make S-09 a live joint question.
+
+## H-005 · 2026-12-06
+
+**Previous prediction (H-004):** the Router's new commits concern change-signals or `real_tasks/` and it freezes no new plan on a synthetic bench. **Scored HIT, weakly.** The Router made no commits at all, so only the negative half was tested. The heading itself was wrong about EvoLab: it said EvoLab was waiting, and EvoLab ran its whole 1.6 programme within four days. The hub's misses keep coming from burst activity in whichever line it calls quiet. Record: 1 invalid hit, 2 misses, 1 weak hit.
+
+**Heading:** Interpretation. The two lines have reached the same position from different tasks, this time through EvoLab's own work, not a shared session. Combining model answers has not raised accuracy in either line (S-09). Code is the comparator a model must survive and, where rules are public, the ceiling (S-07). EvoLab's next question is evidence selection, measured against an exact planner and an adaptive rule-based selector. The open joint question is where a model beats a strong public-rule policy at all.
+
+**Basis:** D-0028, D-0029, D-0030, D-0032; S-07, S-09.
+
+**Confidence:** Medium. Both lines' own reports state the conclusions. Low only on timing, because both lines move in bursts.
+
+**Prediction:** By the next review, EvoLab implements the adaptive public-rule selector (marked "implementation pending") before any paid acquisition-selection run.
+
+**What would change it:** EvoLab funds a paid selection run without that comparator, or a model condition beats the adaptive selector on evidence quality at equal cost.

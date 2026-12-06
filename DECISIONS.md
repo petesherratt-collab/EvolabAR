@@ -166,3 +166,51 @@ Source: Peter, in chat, 2026-12-02, answering STATUS item 4.
 Change: petesherratt-collab/change-signals becomes a read-only tracked source, because it is now the Router's real task (D-0025). It is read as Router evidence, not as a third line, and the hub never writes to it.
 Pinned at: change-signals@1bed3e4 (Amendment 3). Not yet reviewed; the first review of it is the next scheduled review.
 Synthesis effect: None yet. D-0025 still waits for the 2027-01-05 criterion read.
+
+## D-0028 · 2026-12-06 · ADMIT (adds evidence to contested S-09)
+Source: evolab@2050f87 (branch codex/causal-1-3-development) collective_runs/CAUSAL_V16_PILOT_REPORT_20261203.md; collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md.
+Change: With one model and identical complete packets, all four reasoning conditions tied on 36/36 tasks and matched the exact posterior. Interval ±0.282736; no equivalence claimed.
+Cross-line link: Settles the EvoLab half of S-09. The vote's earlier weakness was evidence starvation. Together with D-0023, neither line has measured combining answers raising accuracy over a single strong reader.
+Synthesis effect: Evidence added beneath S-09. Recommended to Peter: lift CONTESTED and revise S-09 to that claim.
+
+## D-0029 · 2026-12-06 · ADMIT (adds evidence to contested S-07)
+Source: evolab@2050f87 (branch codex/causal-1-3-development) CAUSAL_ACQUISITION_SELECTION_DESIGN_20261205.md; collective_runs/CAUSAL_V16_RELATIONAL_PROOF_CONTRACT_REPORT_20261204.md; collective_runs/ACQUISITION_REVISION_V2_REPORT_20261205.md.
+Change: EvoLab makes an adaptive public-rule selector a mandatory comparator, built a deterministic reporting baseline (16/72 supported, all correct), and uses an exact planner as the expected-quality ceiling.
+Cross-line link: Restores the EvoLab half of S-07 contested by D-0018, in a wider form (code as comparator and as ceiling). The selection design is a proposal, so its comparator rule enters as design, not result.
+Synthesis effect: Evidence added beneath S-07. Recommended to Peter: lift CONTESTED and reword S-07 to cover both roles.
+
+## D-0030 · 2026-12-06 · ADMIT (refines S-04)
+Source: evolab@2050f87 (branch codex/causal-1-3-development) CAUSAL_1_6_RELATIONAL_PROOF_CONTRACT.md; collective_runs/CAUSAL_V16_RELATIONAL_PROOF_CONTRACT_REPORT_20261204.md. Adaptive_Router@d2174f1 VERIFIABLE_WITNESS_ROUTING_V1_PLAN.md.
+Change: An offline certificate-or-abstain contract with a deterministic verifier that builds every final field; rejection gives no report and no fallback.
+Cross-line link: A working instance of the separation the Router's paused verifiable-witness design proposed. Sits alongside that paused branch; does not reopen it.
+Synthesis effect: S-04 refined. No model-generated certificate evaluated yet.
+
+## D-0031 · 2026-12-06 · ADMIT (refines S-02)
+Source: evolab@2050f87 (branch codex/causal-1-3-development) collective_runs/CAUSAL_V16_OUTPUT_CONSISTENCY_AUDIT_20261204_REPORT.md.
+Change: A raw provider response had a correct rationale and a different, self-consistent structured answer. Argmax consistency passed all 312 reports, including 17 posterior mismatches.
+Cross-line link: The Router's contracts and racer agreement check the answer fields only. A wrong answer that is internally consistent passes both kinds of check.
+Synthesis effect: S-02 refined.
+
+## D-0032 · 2026-12-06 · ADMIT (contests S-08)
+Source: evolab@2050f87 (branch codex/causal-1-3-development) CAUSAL_ACQUISITION_REVISION_V2.md; collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md.
+Change: EvoLab's designs since 1.6 disclose every rule publicly; none gates tasks against a script. Model errors clustered on stale-cache plus inverted-calibration tasks, which the public decoder read correctly.
+Cross-line link: Weakens S-08's interpretation that the Router's unseen-text procedure is the gate for EvoLab's next generator.
+Synthesis effect: S-08 marked CONTESTED. Original text kept.
+
+## D-0033 · 2026-12-06 · ADMIT (refines S-06)
+Source: evolab@2050f87 (branch codex/causal-1-3-development) collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md.
+Change: Oracle bands did not order the eight acquisition errors; a post-hoc feature combination (stale plus inverted, five tasks) did.
+Cross-line link: Same gap as Router rule 4. A post-hoc association is not a pre-exposure measure.
+Synthesis effect: S-06 refined.
+
+## D-0034 · 2026-12-06 · REJECT
+Source: evolab@2050f87 (branch codex/causal-1-3-development) collective_runs/CAUSAL_V16_RELATIONAL_PROOF_CONTRACT_REPORT_20261204.md ("all-assigned decision loss", non-answer penalty 2).
+Change: Candidate: EvoLab's rule that accuracy on answered cases must be reported with coverage and an abstention penalty should govern how the Router reports program accuracy.
+Failed test: 1 (Cross-line). The Router already reports how many answers its programs served against the whole stream (for example 140 of 160 in flag fallback V1), so this changes nothing in how it is read.
+Synthesis effect: None.
+
+## D-0035 · 2026-12-06 · HOLD (D-0025 unchanged)
+Source: change-signals@1bed3e4 (main, unchanged since pin) AMENDMENT_2.md; origin/data at 0c45d82 (15 daily poll commits, data only).
+Change: First read of change-signals. Step B labels by majority since 24 November after a single fast "sell" outlier; the first answer is kept for comparison. No router report or criterion read yet.
+Waiting for: the 2027-01-05 criterion read, as in D-0025.
+Synthesis effect: None.

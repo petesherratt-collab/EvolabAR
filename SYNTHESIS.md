@@ -1,7 +1,7 @@
 # Synthesis: EvoLab × Adaptive Router
 
 Reflects the commits in `sources.lock` (main plus active work branches in each
-repo; last reviewed 2026-12-02).
+repo; last reviewed 2026-12-06).
 Every entry cites committed files. Observed results, deterministic derivations
 and interpretations are kept separate. Interpretations are marked.
 
@@ -23,6 +23,15 @@ same-typed wrong values.
 - `evolab@111c4f4:COLLECTIVE_INTELLIGENCE_B0_PROTOCOL.md` amendment 0.1-C
 - `Adaptive_Router@06f1d55:RESEARCH_ENDPOINT_2026-09-22.md` "What remains useful"; `README.md` "Explicit runtime requests"
 - Decision: D-0002
+
+Refined 2026-12-06 (D-0031): EvoLab found a final report whose free-text
+rationale was correct (both XORs, the intersection, 7/11) while its structured
+diagnosis and probabilities named a different candidate. The defect was in the
+provider's raw response, not the parser. The diagnosis was the highest-probability
+candidate, so an internal-consistency check passed it; that check passed all 312
+reports, including all 17 posterior mismatches. Schema conformance and agreement
+between output fields are both distinct from correctness.
+- `evolab@2050f87:collective_runs/CAUSAL_V16_OUTPUT_CONSISTENCY_AUDIT_20261204_REPORT.md`
 
 ### S-03 · Prospective freezes, preserved failures, no silent reruns
 Both lines freeze rules before generation, keep failed and invalid attempts with
@@ -72,6 +81,22 @@ a different use of code than the Router's. Whether "both lines require a model
 condition to beat code" still holds for EvoLab is for Peter to decide.
 - `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md` "Questions and comparisons", "Scores and interpretation"
 
+**New EvoLab evidence (2026-12-06, D-0029). Resolvable: see STATUS.**
+Observed: EvoLab now uses code in both roles. As a comparator to beat: its
+acquisition-selection design makes an adaptive public-rule selector a
+"mandatory stronger deterministic comparator", and a deterministic proof-contract
+baseline solved every supported reporting case (16/72 episodes, 22.2% coverage)
+with no model. As a ceiling: an exact planner on the same public model sets the
+expected-quality limit, which EvoLab states no model can beat. In the 36-task
+study the public decoder recovered the correct regime in all eight acquisition
+reports the models got wrong.
+Interpretation: the EvoLab half of S-07 holds again, in a wider form. Both lines
+require a model condition to survive a deterministic comparator, and EvoLab adds
+code as a known ceiling where the rules are fully public.
+- `evolab@2050f87:CAUSAL_ACQUISITION_SELECTION_DESIGN_20261205.md` (proposed design, not executed)
+- `evolab@2050f87:collective_runs/CAUSAL_V16_RELATIONAL_PROOF_CONTRACT_REPORT_20261204.md`
+- `evolab@2050f87:collective_runs/ACQUISITION_REVISION_V2_REPORT_20261205.md`; `collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md`
+
 ## 2. Connections
 
 ### S-04 · EvoLab supplies a task family with a mechanically exact answer
@@ -91,7 +116,17 @@ design (`d2174f1`), which also separates finding an answer from checking it.
 - `Adaptive_Router@d2174f1:VERIFIABLE_WITNESS_ROUTING_V1_PLAN.md`
 - Decisions: D-0004 (original framing rejected), D-0005
 
-### S-08 · The Router's unseen-text method is a ready-made gate for EvoLab's next generator
+Refined 2026-12-06 (D-0030): EvoLab has implemented, offline, the pattern the
+Router's paused verifiable-witness design proposed. A model may submit one
+structured certificate or abstain. A deterministic verifier checks it against the
+purchased evidence and builds every final field from the verified result. A
+rejected certificate yields no report and no fallback answer. Bounded: no
+model-generated certificate has been evaluated; the one supplied certificate was
+constructed offline; scope is easy/moderate relational packets (16/72 episodes).
+- `evolab@2050f87:CAUSAL_1_6_RELATIONAL_PROOF_CONTRACT.md`; `collective_runs/CAUSAL_V16_RELATIONAL_PROOF_CONTRACT_REPORT_20261204.md`
+- `Adaptive_Router@d2174f1:VERIFIABLE_WITNESS_ROUTING_V1_PLAN.md`
+
+### S-08 · The Router's unseen-text method is a ready-made gate for EvoLab's next generator — CONTESTED (2026-12-06)
 Observed (EvoLab): in causal-1.0 the evidence text is templated and names the
 candidate groups outright. EvoLab's own recommendation is that the next
 generator fail any task `scripted_code` (or a stronger script) already solves,
@@ -108,6 +143,19 @@ evidence, as opposed to reading prose, is untested.
 - `evolab@ac36da7:collective_runs/SCRIPTED_DEVELOPMENT_RESULTS_20261117.md` "Reading"
 - `Adaptive_Router@dcecd34:README.md` "Planned jobs V3"; `FAST_PATH_PLANNED_V3_PLAN.md`
 - Decision: D-0011
+
+**CONTESTED (2026-12-06, D-0032).** EvoLab's next designs went the other way.
+Causal-1.6 and acquisition revision V2 disclose every rule publicly, so code
+always succeeds and sets the ceiling. None gates tasks against a script. The
+features that defeated models were not textual: in the 36-task study all eight
+wrong acquisition reports came from the five tasks combining a stale cache with
+inverted calibration (post hoc, five tasks), and the public decoder read each one
+correctly. The Router found keyword code defeated by wording (negation, missing
+words). Observed: what defeats code and what defeats models differ between the
+two lines' tasks. The interpretation above, that the Router's V3 procedure is the
+gate for EvoLab's next generator, no longer matches EvoLab's direction.
+- `evolab@2050f87:CAUSAL_ACQUISITION_REVISION_V2.md`; `collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md` "The recurring error pattern"
+- `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md`
 
 ## 3. Tensions
 
@@ -193,6 +241,22 @@ Causal-1.6 is still the test that would bear on the EvoLab side.
 - `Adaptive_Router@51900b2:FAST_PATH_AGREEMENT_V1_PLAN.md`; `fast_path_agreement_v1_analysis.json`; `FINDINGS_2026-11-25.md` "What did not work"
 - `Adaptive_Router@51900b2:FAST_PATH_FLAG_FALLBACK_V1_PLAN.md`; `BUILD_HISTORY.md` "Flag fallback V1"
 
+**EvoLab's 1.6 results (2026-12-06, D-0028). Resolvable: see STATUS.**
+Observed (EvoLab, one model, identical complete packets): in the 36-task
+exploratory study, single agent, independent vote, independent synthesis and
+communicating team had identical Brier loss on all 36 tasks (0.636755) and every
+report matched the exact posterior. The 9-task pilot differed only by one
+independent-synthesis interpretation error. The 95% exploratory interval for the
+primary contrast is ±0.282736; EvoLab says this is not equivalence and not proof
+that no advantage exists. In acquisition, where conditions chose their own
+evidence, the team made more interpretation errors than the single agent (5 against 3).
+Interpretation: the 1.1–1.5 "weakest condition" result for the vote was evidence
+starvation. With complete evidence the vote sits at the same ceiling as every
+other condition. Neither line has now measured a case where combining model
+answers raised accuracy beyond a single strong reader. The Router's measured use
+of agreement is as a check and a flag.
+- `evolab@2050f87:collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md`; `collective_runs/CAUSAL_V16_PILOT_REPORT_20261203.md`
+
 ## 4. Shared open problems
 
 ### S-06 · No difficulty measure fixed before model exposure has been validated against model behaviour
@@ -226,6 +290,14 @@ It fired too rarely to show that flagged answers are mostly wrong; that rests
 on the descriptive hard-jobs runs (3/17 right). The signal is still measured
 after exposure, and EvoLab has still not scored disagreement.
 - `Adaptive_Router@51900b2:FAST_PATH_PHASE_C_V1_PLAN.md`; `fast_path_phase_c_v1_analysis.json` "uncertainty"
+
+Refined 2026-12-06 (D-0033): in EvoLab's 36-task study the oracle bands again did
+not order errors. The eight wrong acquisition reports fell on easy, moderate and
+hard tasks alike. All eight sat on the only tasks combining a stale cache with
+inverted calibration. That is a post-hoc association across five tasks, not a
+validated measure. In fixed-packet reasoning there was no error and no
+disagreement for EvoLab to score as a flag.
+- `evolab@2050f87:collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md` "The recurring error pattern"
 
 ### S-10 · Neither line has a cost unit that captures what a condition can do
 Observed (EvoLab): under equal provider tokens, the single agent spent 75.3% of
@@ -264,3 +336,6 @@ None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-001
 - 2026-12-02: S-09 gained Router agreement evidence (stays CONTESTED). S-06
   refined with the first prospective flag reading. No new entries. EvoLab
   unchanged since 2026-11-21.
+- 2026-12-06: EvoLab's 1.6 burst (2–5 December). Evidence added to S-07 and
+  S-09 (both now resolvable). S-08 marked CONTESTED. S-02, S-04 and S-06
+  refined. No new entries.
