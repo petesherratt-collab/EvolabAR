@@ -71,3 +71,17 @@ Append-only. Each review scores the previous prediction before writing a new hea
 **Prediction:** By the next review, EvoLab implements the adaptive public-rule selector (marked "implementation pending") before any paid acquisition-selection run.
 
 **What would change it:** EvoLab funds a paid selection run without that comparator, or a model condition beats the adaptive selector on evidence quality at equal cost.
+
+## H-006 · 2026-12-11
+
+**Previous prediction (H-005):** EvoLab implements the adaptive public-rule selector before any paid acquisition-selection run. **Scored HIT.** The acquisition V2 pilot (frozen 7 December) ran bundle-aware gain per cost, cheapest, random and the exact planner on the same worlds as the model arms. Two hits in a row now; the heading's read on EvoLab's method held even through a fast burst.
+
+**Heading:** Interpretation. Both lines have exhausted the tasks where code already knows the answer and are moving to real work. EvoLab now repairs real defects in its own code, its first task with no code ceiling. The Router hardens its product path and waits on change-signals, where step A looks like a judgement code cannot capture. The joint question is shifting from "does combining models help?" (answered no so far, S-09) to "how do you show a check is worth having when natural errors are rare?" (S-11).
+
+**Basis:** D-0036, D-0037, D-0038, D-0040; S-07, S-09, S-11.
+
+**Confidence:** Medium. Both lines' own reports say further synthetic runs are not justified. Timing is still burst-driven.
+
+**Prediction:** By the next review, EvoLab runs its prepared v3 maintenance pilot ($3 cap) and reports official accepted repairs per arm with the secondary diagnostic kept separate.
+
+**What would change it:** EvoLab returns to a synthetic causal task family, or change-signals' read shows step A adopted as code.

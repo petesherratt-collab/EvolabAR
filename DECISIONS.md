@@ -214,3 +214,40 @@ Source: change-signals@1bed3e4 (main, unchanged since pin) AMENDMENT_2.md; origi
 Change: First read of change-signals. Step B labels by majority since 24 November after a single fast "sell" outlier; the first answer is kept for comparison. No router report or criterion read yet.
 Waiting for: the 2027-01-05 criterion read, as in D-0025.
 Synthesis effect: None.
+
+## D-0036 · 2026-12-11 · ADMIT (adds evidence to contested S-09)
+Source: evolab@0582758 (branch codex/causal-1-3-development) collective_runs/DISTRIBUTED_INFORMATION_PILOT_20261209_REPORT.md; collective_runs/COLLABORATION_REVIEW_PILOT_20261208_REPORT.md.
+Change: Specialists with half the evidence each, plus an integrator, matched a pooled solo agent on 9/9 at about 2.64 times the cost. Independent proposals and review changed no action in 12/12 states.
+Cross-line link: Measures information partition, the variable S-09's interpretation could not separate. With faithful transmission it cost no accuracy and combining added none, consistent with the Router's agreement result (D-0023).
+Synthesis effect: Evidence added beneath S-09. Still for Peter to resolve.
+
+## D-0037 · 2026-12-11 · ADMIT (adds evidence to S-07)
+Source: evolab@0582758 (branch codex/causal-1-3-development) collective_runs/ACQUISITION_V2_PILOT_20261207_REPORT.md "Deterministic comparisons"; collective_runs/DISTRIBUTED_INFORMATION_PILOT_20261209_REPORT.md.
+Change: Models beat three rule-based selectors on six known cases (gap 0.094 against 0.169 to 0.271) but not the exact public planner, which EvoLab calls already a solution.
+Cross-line link: Places EvoLab's models between a weak and an optimal code comparator, the same test the Router applies to code-only and hybrid arms.
+Synthesis effect: Evidence added beneath S-07.
+
+## D-0038 · 2026-12-11 · ADMIT (new S-11)
+Source: Adaptive_Router@a5e0c6b HANDOFF.md; Adaptive_Router@d78b054 FAST_PATH_RULE_PROBES_V19_PLAN.md. evolab@0582758 (branch codex/causal-1-3-development) collective_runs/COLLABORATION_REVIEW_PILOT_20261208_REPORT.md; collective_runs/MAINTENANCE_WORKLOAD_AUDIT_20261209_REPORT.md.
+Change: The Router's checks are shown only on planted faults; unplanted controls left them untested. EvoLab's review conditions found no errors to correct and its new maintenance tasks use real, unplanted defects.
+Cross-line link: Each line's null for its error-catcher (Router V33–V35 "NOT TESTED"; EvoLab review ties) needs reading the same way: no natural errors arose, so value in use is unmeasured.
+Synthesis effect: New entry S-11 under "Shared open problems".
+
+## D-0039 · 2026-12-11 · ADMIT (refines S-02)
+Source: Adaptive_Router@d78b054 FAST_PATH_RULE_PROBES_V19_PLAN.md; BUILD_HISTORY.md "Rule probes V19".
+Change: A second program sharing a planted fault agreed with it on every input; 18 late-fault answers got through the audit sample.
+Cross-line link: Pairs with D-0031. In both lines, agreement among a model's own outputs or between two model-written artefacts did not establish correctness.
+Synthesis effect: S-02 refined.
+
+## D-0040 · 2026-12-11 · HOLD (updates D-0025 and D-0035)
+Source: change-signals@0e45d0e AMENDMENT_4.md.
+Change: After two Router faults were fixed, one live attempt wrote complete code for step A ("is it cosmetic?") that reproduced 29 of 49 agreed answers (base rate 25), and adoption rejected it. Recorded before the 2027-01-05 read.
+Cross-line link (candidate): the first real judgement step where models agree but code cannot be written, the opposite case to EvoLab's public-rule tasks (S-07). One attempt is not the criterion.
+Waiting for: the 2027-01-05 criterion read.
+Synthesis effect: None.
+
+## D-0041 · 2026-12-11 · REJECT
+Source: evolab@0582758 (branch codex/causal-1-3-development) collective_runs/MAINTENANCE_REPAIR_CAMPAIGN_20261210_REPORT.md.
+Change: Candidate: EvoLab's "cost per accepted repair, including failed attempts" as the shared cost unit S-10 lacks.
+Failed test: 3 (New). S-10 already records both lines reporting realised cost beside outcomes; with one accepted repair in ten attempts, this adds a label, not a tested unit.
+Synthesis effect: None.

@@ -1,7 +1,7 @@
 # Synthesis: EvoLab × Adaptive Router
 
 Reflects the commits in `sources.lock` (main plus active work branches in each
-repo; last reviewed 2026-12-06).
+repo; last reviewed 2026-12-11).
 Every entry cites committed files. Observed results, deterministic derivations
 and interpretations are kept separate. Interpretations are marked.
 
@@ -32,6 +32,14 @@ candidate, so an internal-consistency check passed it; that check passed all 312
 reports, including all 17 posterior mismatches. Schema conformance and agreement
 between output fields are both distinct from correctness.
 - `evolab@2050f87:collective_runs/CAUSAL_V16_OUTPUT_CONSISTENCY_AUDIT_20261204_REPORT.md`
+
+Refined 2026-12-11 (D-0039): the Router's rule check compares an adopted
+program with a second, independently written program on 200 generated inputs. When
+a planted second program shared the planted fault (rule probes V19), the two agreed
+on every input and the check could not see the fault; the 25% audit sample let 18
+late-fault answers through. Agreement between two model-written programs is not
+correctness, as agreement between a report's own fields was not in EvoLab (D-0031).
+- `Adaptive_Router@d78b054:FAST_PATH_RULE_PROBES_V19_PLAN.md`; `BUILD_HISTORY.md` "Rule probes V19"
 
 ### S-03 · Prospective freezes, preserved failures, no silent reruns
 Both lines freeze rules before generation, keep failed and invalid attempts with
@@ -96,6 +104,17 @@ code as a known ceiling where the rules are fully public.
 - `evolab@2050f87:CAUSAL_ACQUISITION_SELECTION_DESIGN_20261205.md` (proposed design, not executed)
 - `evolab@2050f87:collective_runs/CAUSAL_V16_RELATIONAL_PROOF_CONTRACT_REPORT_20261204.md`
 - `evolab@2050f87:collective_runs/ACQUISITION_REVISION_V2_REPORT_20261205.md`; `collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md`
+
+**Further EvoLab evidence (2026-12-11, D-0037).** In the acquisition V2 pilot
+(six known-profile tasks, $0.07) both model conditions had lower realised gap
+(0.094) than three rule-based selectors on the same worlds: cheapest package
+0.271, random 0.204, bundle-aware gain per cost 0.169. They spent more evidence
+than gain per cost. The exact public planner remains a full solution, and EvoLab
+concludes a further model study "needs the separate research rationale". In the
+distributed-information pilot, a lossless deterministic reference "already solves
+every world". Observed: on EvoLab's public-rule tasks models can beat simple rule
+selectors but not the exact rule-based optimum.
+- `evolab@0582758:collective_runs/ACQUISITION_V2_PILOT_20261207_REPORT.md` "Deterministic comparisons"; `collective_runs/DISTRIBUTED_INFORMATION_PILOT_20261209_REPORT.md`
 
 ## 2. Connections
 
@@ -257,6 +276,21 @@ answers raised accuracy beyond a single strong reader. The Router's measured use
 of agreement is as a check and a flag.
 - `evolab@2050f87:collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md`; `collective_runs/CAUSAL_V16_PILOT_REPORT_20261203.md`
 
+**Further EvoLab evidence (2026-12-11, D-0036).** Two further pilots, one model
+each, small development samples:
+- Distributed information (9 states): two specialists each saw half the evidence
+  and an integrator saw only their messages. All 18 messages were faithful and
+  all 9 answers exact, the same as one agent with all the evidence, at about 2.64
+  times its provider cost ($0.0312 against $0.0118).
+- Collaboration review (12 states): two independent proposals, one- and
+  two-proposal review, and solo revision all chose the same action in 12/12
+  states. Review changed nothing because there was nothing to correct.
+Observed: partitioned information did not cost accuracy when it was transmitted
+faithfully, and combining or reviewing answers added none. This is the variable
+S-09's original interpretation could not separate, now measured in EvoLab on one
+model only.
+- `evolab@0582758:collective_runs/DISTRIBUTED_INFORMATION_PILOT_20261209_REPORT.md`; `collective_runs/COLLABORATION_REVIEW_PILOT_20261208_REPORT.md`
+
 ## 4. Shared open problems
 
 ### S-06 · No difficulty measure fixed before model exposure has been validated against model behaviour
@@ -321,6 +355,20 @@ it. There is still no unit they share.
 - `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md` "Explicit stopping and resource accounting"
 - `Adaptive_Router@2e46cee:README.md` "Hard jobs"
 
+### S-11 · Error-catching mechanisms are rarely tested on natural errors
+Observed (Router): the rule check and holds were shown to work only against
+planted faults (rule probes V9–V32). In the unplanted control runs V33–V35 the
+programs were right and the checks were "NOT TESTED".
+Observed (EvoLab): independent proposals plus review, and specialists plus
+integration, found no errors to correct in 12 and 9 states. Its maintenance
+tasks were built from real defects in its own code, with "no bugs planted".
+Open problem: neither line has measured how often its checks catch errors that
+arise naturally. The Router supplies the errors by planting them; EvoLab has
+moved to real defects. Neither method alone shows a check's value in use.
+- `Adaptive_Router@a5e0c6b:HANDOFF.md` "The rule-probes line in brief"; `Adaptive_Router@d78b054:FAST_PATH_RULE_PROBES_V19_PLAN.md`
+- `evolab@0582758:collective_runs/COLLABORATION_REVIEW_PILOT_20261208_REPORT.md`; `collective_runs/MAINTENANCE_WORKLOAD_AUDIT_20261209_REPORT.md`
+- Decision: D-0038
+
 ## 5. Candidate joint experiments
 
 None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-0016).
@@ -339,3 +387,5 @@ None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-001
 - 2026-12-06: EvoLab's 1.6 burst (2–5 December). Evidence added to S-07 and
   S-09 (both now resolvable). S-08 marked CONTESTED. S-02, S-04 and S-06
   refined. No new entries.
+- 2026-12-11: S-11 added (shared open problem). Evidence added to S-07 and
+  S-09. S-02 refined with the Router's shared-fault result.
