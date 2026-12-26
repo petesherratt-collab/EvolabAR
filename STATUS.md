@@ -5,15 +5,15 @@
 **Heading:** Both lines have now tested models against cheap code on repeated runs, and code or independent checking carried the result; the open question is how checks do on natural program errors. Confidence medium. Last prediction (H-006): MISS. Record: 1 invalid hit, 3 misses, 1 weak hit, 1 hit.
 
 ## Needs your decision
-1. **New alarm: S-11 is CONTESTED.** It says neither line has measured checks on natural errors. The Router now has, for answers: 13 of 120 served race answers on your bank weeks were wrong, and 12 of the 13 were marked. For written programs it still holds. Suggest: narrow S-11 to programs.
-2. **S-09, S-07, S-08, S-05 still CONTESTED.** Suggestions: reword S-09 to "agreement helps only between answers that fail independently"; reword S-07; retire S-08 and S-05. Reply "go with your suggestions" to apply these and item 1.
-3. **Hub repo still at 2b6903b.** Patches 0001–0005 wait, then this review.
-4. **Carried:** project instructions call the Router closed.
-- No BALANCE flag. No new proposals. HOLD D-0040 (change-signals step A) waits for 2027-01-05.
+1. **Project instructions** still call the Router closed. Only you can edit them.
+- No contested entries, no BALANCE flag, no new proposals. HOLD D-0040 (change-signals step A) waits for 2027-01-05.
+
+## Decided 2026-12-26
+- S-07 and S-09 reworded, S-11 narrowed (D-0049 to D-0051). S-05 and S-08 retired (D-0052, D-0053).
 
 ## Admitted this review
 - D-0042 → S-07 evidence (a model in a search role did not reliably beat plain code; stronger plain code did better)
-- D-0043 → S-11 contested (Router checks measured on natural answer errors)
+- D-0043 → S-11 contested, then narrowed (Router checks measured on natural answer errors)
 - D-0044 → S-09 evidence (agreement within one provider can share a mistake)
 - D-0045 → new S-12 (single runs hide run-to-run variation in both lines)
 
@@ -28,8 +28,8 @@
 - change-signals: daily polls only.
 
 ## Synthesis size and balance
-- Entries: Shared method 4 · Connections 2 · Tensions 2 · Open problems 4 · Joint experiments 0 (total 12; +1). Contested: S-05, S-07, S-08, S-09, S-11.
-- Entries citing EvoLab 12/12 · Router 12/12
+- Entries: Shared method 4 · Connections 1 · Tensions 1 · Open problems 4 · Joint experiments 0 (total 10; one added, two retired). Contested: none.
+- Entries citing EvoLab 10/10 · Router 10/10
 - Admissions over the last 5 reviews: 5 updates · 2 updates · 6 updates · 4 (one new) · 4 (one new). This review: EvoLab-sourced 1, Router-sourced 2, both 1.
 - Proposals hosted: EvoLab 0 · Router 0
 - Balance judgement: both lines active and both shaping entries. No distortion found.

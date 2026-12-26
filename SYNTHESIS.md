@@ -48,7 +48,18 @@ their cost, and treat negative results as results. Retries get new identities.
 - `Adaptive_Router@06f1d55:RESEARCH_ENDPOINT_2026-09-22.md` "Conditions for reopening"; `BUILD_HISTORY.md` Standing rules 1, 16
 - Decision: D-0003
 
-### S-07 · A model condition must beat a code-only floor — CONTESTED (2026-11-22)
+### S-07 · Compare a model condition with the best cheap code available
+A model condition is worth its compute only where it does something the best
+cheap code does not. Code serves as a floor to beat, or, where the rules are
+fully public, as a known ceiling to measure distance from. The comparison code
+should be the strongest cheap version, not the first one tried.
+Consequence, carried over from retired S-05: any joint experiment needs a
+code-only arm. B0's frozen four-condition evaluation has none, and need not
+change for its own question.
+Reworded by Peter's decision 2026-12-26 (D-0049). The evidence below is kept as
+it was filed.
+
+**Original wording (superseded): "A model condition must beat a code-only floor".**
 Both lines now run a condition with no model: a program written by someone who
 knows the task format, seeing only what the agents see. EvoLab states the rule
 directly: a model condition is worth its compute only where it beats this
@@ -165,68 +176,23 @@ constructed offline; scope is easy/moderate relational packets (16/72 episodes).
 - `evolab@2050f87:CAUSAL_1_6_RELATIONAL_PROOF_CONTRACT.md`; `collective_runs/CAUSAL_V16_RELATIONAL_PROOF_CONTRACT_REPORT_20261204.md`
 - `Adaptive_Router@d2174f1:VERIFIABLE_WITNESS_ROUTING_V1_PLAN.md`
 
-### S-08 · The Router's unseen-text method is a ready-made gate for EvoLab's next generator — CONTESTED (2026-12-06)
-Observed (EvoLab): in causal-1.0 the evidence text is templated and names the
-candidate groups outright. EvoLab's own recommendation is that the next
-generator fail any task `scripted_code` (or a stronger script) already solves,
-using varied wording, mappings that must be inferred and noisy channels.
-Observed (Router): on prose written by a model outside the roster and
-hand-checked, frozen keyword rules failed on complaints with no complaint word,
-places missing from their lists, negations and meetings described only by
-subject. Models did not fail on these texts.
-Interpretation: the Router's V3 procedure is a working protocol for that EvoLab
-gate. Freeze the script before the text exists, have an out-of-roster model write
-the text, then hand-check it. Its failure list shows which text features defeat
-a template reader. Whether the same features defeat a script that has to *buy*
-evidence, as opposed to reading prose, is untested.
-- `evolab@ac36da7:collective_runs/SCRIPTED_DEVELOPMENT_RESULTS_20261117.md` "Reading"
-- `Adaptive_Router@dcecd34:README.md` "Planned jobs V3"; `FAST_PATH_PLANNED_V3_PLAN.md`
-- Decision: D-0011
-
-**CONTESTED (2026-12-06, D-0032).** EvoLab's next designs went the other way.
-Causal-1.6 and acquisition revision V2 disclose every rule publicly, so code
-always succeeds and sets the ceiling. None gates tasks against a script. The
-features that defeated models were not textual: in the 36-task study all eight
-wrong acquisition reports came from the five tasks combining a stale cache with
-inverted calibration (post hoc, five tasks), and the public decoder read each one
-correctly. The Router found keyword code defeated by wording (negation, missing
-words). Observed: what defeats code and what defeats models differ between the
-two lines' tasks. The interpretation above, that the Router's V3 procedure is the
-gate for EvoLab's next generator, no longer matches EvoLab's direction.
-- `evolab@2050f87:CAUSAL_ACQUISITION_REVISION_V2.md`; `collective_runs/CAUSAL_V16_EXPLORATORY_36_REPORT_20261204.md` "The recurring error pattern"
-- `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md`
-
 ## 3. Tensions
 
-### S-05 · Router requires a deterministic baseline; B0 has none — CONTESTED (2026-11-18)
-Observed: the Router's reopening conditions require a deterministic baseline
-arm, and any model-search role must survive comparison with ordinary
-deterministic code. B0's four conditions are all model-backed (§9). No
-deterministic acquisition policy is defined.
-Observed: EvoLab's oracle computes exact candidate posteriors from any purchased
-evidence set.
-Interpretation: a deterministic policy that buys evidence along the oracle's
-minimum sufficient path would likely reach near-zero loss on `causal-1.0`
-tasks. This is not a defect in B0, whose question is collective versus single
-agent. But any joint experiment run in EvoLab's arena must include such an arm,
-or it cannot satisfy the Router's conditions.
-- `Adaptive_Router@06f1d55:RESEARCH_ENDPOINT_2026-09-22.md` "Conditions for reopening"
-- `evolab@111c4f4:COLLECTIVE_INTELLIGENCE_B0_PROTOCOL.md` §9; amendment 0.1-D
-- Decision: D-0006
+### S-09 · Agreement between models is informative only as far as their errors are independent
+Observed (Router): splits settled across providers were right 22 of 22 times;
+within one provider, 2 of 3. Two providers have also agreed on a wrong figure, so
+different providers reduce shared mistakes and do not remove them.
+Observed (EvoLab): copies of one model given the same complete evidence matched
+the single agent on all 36 tasks, so agreement among them added nothing.
+Interpretation: agreement is a useful check when the answers can fail separately.
+Neither line has shown that combining answers beats its best single reader.
+Where the lines differ: the Router relies on agreement across providers; B0
+excludes mixed models, so it cannot test this. The same-provider count is three.
+Reworded by Peter's decision 2026-12-26 (D-0050). The evidence below is kept as
+it was filed.
 
-**New evidence (2026-11-18), contesting the claim above.** EvoLab amendment
-0.1-G adds a deterministic condition, `scripted_code`, for development use. It
-sits beside B0 and leaves the frozen files untouched. It reached loss 0 at
-minimum cost on all nine causal-1.0 development tasks, so the interpretation
-above is now observed. B0's frozen four-condition evaluation configuration
-still has no deterministic arm, and `scripted_code` has not been run on the
-causal-1.1 to 1.5 task sets.
-Awaiting Peter: retire S-05 into S-07, or revise it to "B0's frozen evaluation
-configuration has no deterministic arm".
-- `evolab@ac36da7:CODE_ONLY_CONDITION_AMENDMENT_0_1_G.md`; `collective_runs/SCRIPTED_DEVELOPMENT_RESULTS_20261117.md`
-- Decision: D-0010
-
-### S-09 · Model agreement: a reliable label in the Router, the weakest condition in EvoLab — CONTESTED (2026-11-22)
+**Original wording (superseded): "Model agreement: a reliable label in the Router,
+the weakest condition in EvoLab".**
 Observed (Router): unanimous agreement among five racing models from several
 providers is stored as a gate example. No stored request example was wrong in
 timing V1, timing V2 or the majority follow-up. Exception: in jobs V2, three
@@ -391,7 +357,16 @@ it. There is still no unit they share.
 - `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md` "Explicit stopping and resource accounting"
 - `Adaptive_Router@2e46cee:README.md` "Hard jobs"
 
-### S-11 · Error-catching mechanisms are rarely tested on natural errors — CONTESTED (2026-12-26)
+### S-11 · Neither line has measured how often its checks catch natural errors in written programs
+The Router has now measured its marks on natural errors in served answers (12 of
+13 wrong answers marked, descriptive). Its checks on written programs, and
+EvoLab's review and integration steps, have met only planted or copied faults,
+or no errors at all.
+Narrowed by Peter's decision 2026-12-26 (D-0051). The evidence below is kept as
+it was filed.
+
+**Original wording (superseded): "Error-catching mechanisms are rarely tested on
+natural errors".**
 Observed (Router): the rule check and holds were shown to work only against
 planted faults (rule probes V9–V32). In the unplanted control runs V33–V35 the
 programs were right and the checks were "NOT TESTED".
@@ -416,8 +391,6 @@ It still holds for written programs. The Router's audits were measured on a
 planted fault (65 of 66 weeks caught, against 35 under the old rule) and on
 slips copied from racers; no program written on the bank weeks has been wrong
 in that way. EvoLab has added nothing here.
-Suggested wording, for Peter: "Neither line has measured how often its checks
-catch errors that arise naturally in written programs."
 - `Adaptive_Router@21bcb39:BANK_WEEKLY_V5_PLAN.md` to `BANK_WEEKLY_V8_PLAN.md` "Results"; `AUDIT_ACROSS_PROVIDERS_PLAN.md`; `AUDIT_MATCH_TWO_PLAN.md` "Limits"
 
 ### S-12 · A single run hides how much an arm varies between runs
@@ -441,6 +414,17 @@ a setting.
 
 None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-0016).
 
+## Retired entries
+
+Retired by Peter's decision 2026-12-26. IDs are not reused. The full text is at
+`EvolabAR@9c66094:SYNTHESIS.md`.
+
+- **S-05 · Router requires a deterministic baseline; B0 has none.** Retired into
+  S-07, which carries its one live consequence (D-0052).
+- **S-08 · The Router's unseen-text method is a ready-made gate for EvoLab's next
+  generator.** Retired because EvoLab's designs since causal-1.6 disclose every
+  rule and do not gate tasks against a script (D-0053).
+
 ## Change log
 
 - 2026-11-17: S-01 to S-06 created (first review, main branches only).
@@ -459,3 +443,6 @@ None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-001
   S-09. S-02 refined with the Router's shared-fault result.
 - 2026-12-26: S-12 added (shared open problem). S-11 marked CONTESTED. Evidence
   added to S-07 and S-09, which stay CONTESTED.
+- 2026-12-26 (Peter's decisions): S-07 and S-09 reworded and S-11 narrowed;
+  CONTESTED lifted from all three. S-05 and S-08 retired. No evidence removed
+  from the live entries.

@@ -293,3 +293,31 @@ Source: Adaptive_Router@21bcb39 BANK_WEEKLY_V11_PLAN.md.
 Change: V11 runs the new audit rules live on real weeks with nothing planted. Planned and approved; no result committed.
 Waiting for: V11's committed results, and any natural program error an audit meets (S-11).
 Synthesis effect: None. D-0040 is unchanged and still waits for 2027-01-05.
+
+## D-0049 · 2026-12-26 · ADMIT (Peter's decision: S-07 reworded)
+Source: Peter, hub conversation 2026-12-26 ("go with your suggestions"). Evidence already filed: D-0009, D-0018, D-0021, D-0037, D-0042.
+Change: S-07 now says to compare a model condition with the best cheap code, as a floor or as a ceiling. It takes over S-05's consequence for joint experiments.
+Cross-line link: Covers both uses of code: the Router's floor and EvoLab's known ceiling.
+Synthesis effect: CONTESTED lifted. Original wording and evidence kept beneath.
+
+## D-0050 · 2026-12-26 · ADMIT (Peter's decision: S-09 reworded)
+Source: Peter, hub conversation 2026-12-26 ("go with your suggestions"). Evidence already filed: D-0012, D-0017, D-0023, D-0028, D-0036, D-0044.
+Change: S-09 now says agreement is informative only as far as the answers' errors are independent. Marked as interpretation; the same-provider count is three.
+Cross-line link: Explains the Router's and EvoLab's different results by one condition, and records that B0 cannot test it.
+Synthesis effect: CONTESTED lifted. Original wording and evidence kept beneath.
+
+## D-0051 · 2026-12-26 · ADMIT (Peter's decision: S-11 narrowed)
+Source: Peter, hub conversation 2026-12-26 ("go with your suggestions"). Evidence already filed: D-0038, D-0043.
+Change: S-11 now covers natural errors in written programs, and EvoLab's review steps. The Router's answers are no longer included.
+Cross-line link: Unchanged: neither line can yet state its program checks' value in use.
+Synthesis effect: CONTESTED lifted. Original wording and evidence kept beneath.
+
+## D-0052 · 2026-12-26 · RETIRE S-05 (Peter's decision)
+Source: Peter, hub conversation 2026-12-26 ("go with your suggestions"). Evidence already filed: D-0006, D-0010.
+Change: Retired into S-07.
+Synthesis effect: Moved to "Retired entries". Full text at EvolabAR@9c66094.
+
+## D-0053 · 2026-12-26 · RETIRE S-08 (Peter's decision)
+Source: Peter, hub conversation 2026-12-26 ("go with your suggestions"). Evidence already filed: D-0011, D-0032.
+Change: EvoLab did not take the direction S-08 assumed.
+Synthesis effect: Moved to "Retired entries". Full text at EvolabAR@9c66094.
