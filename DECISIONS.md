@@ -251,3 +251,45 @@ Source: evolab@0582758 (branch codex/causal-1-3-development) collective_runs/MAI
 Change: Candidate: EvoLab's "cost per accepted repair, including failed attempts" as the shared cost unit S-10 lacks.
 Failed test: 3 (New). S-10 already records both lines reporting realised cost beside outcomes; with one accepted repair in ten attempts, this adds a label, not a tested unit.
 Synthesis effect: None.
+
+## D-0042 · 2026-12-26 · ADMIT (adds evidence to contested S-07)
+Source: evolab@4056c99 (branch long-run-line) OPERATOR_SPREAD_RESULTS.md; NEWCOMERS_RESULTS.md; LONG_RUN_CLOSING_SUMMARY.md.
+Change: A 4B local model proposing strategies did not separate from 21 runs per seed of mutate/crossover code. Random newcomers, with no model, improved that code on 12 new markets (p = 0.035 training, 0.008 test).
+Cross-line link: The Router's reopening conditions say a model-search role must survive comparison with ordinary deterministic code. This is the first test of such a role in either line, and it shows the comparison code must itself be the best cheap version. Does not reopen local authority.
+Synthesis effect: Evidence added beneath S-07. Provenance recorded: designed in the hub's own conversation, not independent.
+
+## D-0043 · 2026-12-26 · ADMIT (contests S-11)
+Source: Adaptive_Router@21bcb39 (branch ccr-23487558-3yzwx4) BANK_WEEKLY_V5 to V8 results; AUDIT_ACROSS_PROVIDERS_PLAN.md; AUDIT_MATCH_TWO_PLAN.md.
+Change: On real bank weeks with nothing planted, 13 of 120 served race answers were wrong and 12 of those were marked. Program audits were still measured only on planted or copied faults.
+Cross-line link: S-11 says neither line had this measurement. The Router now has it for answers, which leaves EvoLab's review conditions (no errors to correct) as the unmeasured side.
+Synthesis effect: S-11 marked CONTESTED. Original text kept; narrower wording suggested.
+
+## D-0044 · 2026-12-26 · ADMIT (adds evidence to contested S-09)
+Source: Adaptive_Router@21bcb39 BANK_WEEKLY_V4, V6, V7 and V8 results.
+Change: Splits settled across providers were right 22 of 22; within one provider, 2 of 3. Needing three agreeing answers from two providers after a split fixed 6 of 60 weeks and spoiled none.
+Cross-line link: S-09 named provider diversity as one of two unseparated explanations for the lines' different results on agreement. EvoLab's voters are copies of one model.
+Synthesis effect: Evidence added beneath S-09. Suggested rewording changed; see STATUS.
+
+## D-0045 · 2026-12-26 · ADMIT
+Source: evolab@4056c99 OPERATOR_SPREAD_RESULTS.md, LONG_RUN_V2_RESULTS.md; Adaptive_Router@21bcb39 BANK_WEEKLY_V6_PLAN.md, BANK_WEEKLY_V7_PLAN.md.
+Change: EvoLab's single baseline run was the worst of 21 and changed how a result read. The Router's same race on the same 30 weeks gave 24 and 27 right.
+Cross-line link: Changes how single-run comparisons in both lines should be read, for example the Router's V3 against V9.
+Synthesis effect: New entry S-12 under "Shared open problems". EvoLab half not independent (see D-0042).
+
+## D-0046 · 2026-12-26 · REJECT
+Source: evolab@4056c99 LONG_RUN_V2_RESULTS.md.
+Change: Telling the model why a proposal was rejected cut position-cap errors from 32.1% to 4.6% of attempts and left window-order errors about the same (26.0% to 27.6%).
+Failed test: 1 (Cross-line). No Router result or rule reads differently because of it.
+Synthesis effect: None.
+
+## D-0047 · 2026-12-26 · REJECT
+Source: Adaptive_Router@21bcb39 AUDIT_MATCH_TWO_PLAN.md.
+Change: An audit satisfied by one matching racer passed 56 of 75 programs that shared a racer's slip; needing two providers passes 1.
+Failed test: 3 (New). S-02 already records that artefacts sharing a fault agree with each other (D-0039). This is the Router's fix for it.
+Synthesis effect: None.
+
+## D-0048 · 2026-12-26 · HOLD
+Source: Adaptive_Router@21bcb39 BANK_WEEKLY_V11_PLAN.md.
+Change: V11 runs the new audit rules live on real weeks with nothing planted. Planned and approved; no result committed.
+Waiting for: V11's committed results, and any natural program error an audit meets (S-11).
+Synthesis effect: None. D-0040 is unchanged and still waits for 2027-01-05.

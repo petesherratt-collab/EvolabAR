@@ -1,12 +1,11 @@
-reviewed: 2026-12-11
+reviewed: 2026-12-26
 # Tracks main plus active work branches. Unmerged branches are cited by branch name in DECISIONS.md.
 evolab main 4f875b963a6e5ae6fbac65bb55cf4b84e3218721
 evolab codex/causal-1-3-development 05827587ad79d8ef37af25bed0e5631a734cc46b
-evolab ccr-23487558-3yzwx4 ac36da70b488fc2187579c73838adfca5e99182c  # merged into main via PR #1
+evolab long-run-line 4056c9922c341b35132ae7a126b28fb3800e5cd5
 adaptive_router main d78b054b6390bdf8c113681cbe58dfe4bf5850a1
-adaptive_router ccr-23487558-3yzwx4 a5e0c6bde77974a7531de344fd244b5f22319f5b  # ahead of main (rule probes V25–V35, smoke tests)
-adaptive_router ccr-29a53f53-nj6nlk 8d519c51208ee754da668dd7f467c6a4d05aeb2a
+adaptive_router ccr-23487558-3yzwx4 21bcb39524d417bb866f00b357e10b8d35693b9a
+adaptive_router claude/kind-mayer-s5hmhc 37039c6371e84317a7da7bdfd8809a3399c4f927  # seen, not reviewed: weekly answer key for the bank run
 adaptive_router experiment/verifiable-witness-routing-v1 d2174f14634bf70db155152943620842423fba4d
-change_signals main 0e45d0e242ac05f0159aae48441d04d6d7d8380a  # Router evidence (D-0027)
-change_signals data 072799c04b6eec9fcf181ab07480c668bcf3f0ba  # daily polls only
-# Superseded by codex/causal-1-3 (contains both): codex/causal-1-1-development 8f4b3a2, codex/causal-1-2-development dee6fee
+change_signals main 0e45d0e242ac05f0159aae48441d04d6d7d8380a  # read-only Router evidence (D-0027)
+change_signals data 09cbbcec2f201b65ba26871be93ec8b441ebc079

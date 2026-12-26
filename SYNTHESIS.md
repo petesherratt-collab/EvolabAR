@@ -1,7 +1,7 @@
 # Synthesis: EvoLab × Adaptive Router
 
 Reflects the commits in `sources.lock` (main plus active work branches in each
-repo; last reviewed 2026-12-11).
+repo; last reviewed 2026-12-26).
 Every entry cites committed files. Observed results, deterministic derivations
 and interpretations are kept separate. Interpretations are marked.
 
@@ -115,6 +115,26 @@ distributed-information pilot, a lossless deterministic reference "already solve
 every world". Observed: on EvoLab's public-rule tasks models can beat simple rule
 selectors but not the exact rule-based optimum.
 - `evolab@0582758:collective_runs/ACQUISITION_V2_PILOT_20261207_REPORT.md` "Deterministic comparisons"; `collective_runs/DISTRIBUTED_INFORMATION_PILOT_20261209_REPORT.md`
+
+**Further EvoLab evidence (2026-12-26, D-0042).** EvoLab put a local model in a
+search role: Gemma 3 4B proposed trading strategies on a five-field grammar, and
+code checked, scored and selected them.
+Observed: against 21 runs per seed of plain mutate/crossover code, neither model
+arm separated on training fitness (2 of 6 runs above the operator median in
+each). The model ended above all 21 on one market of three and at or below the
+median on the other two. None of its 12 runs beat all 21 on test return.
+Observed: adding random newcomers to the plain code, with no model, met its
+frozen test on 12 new markets (training 7 better, 1 worse, 4 tied, p = 0.035;
+test 7, 0, 5, p = 0.008).
+Interpretation: the Router's endpoint says a model-search role "must survive
+comparison with ordinary deterministic code". Here it did not, reliably. The
+floor should also be the best cheap code, not the first code tried. One
+small grammar only. This sits beside the Router's closed local-authority line
+and does not reopen it.
+Provenance: EvoLab's long-run line was designed and written up in the hub's own
+conversation. The hub is not an independent witness for this evidence.
+- `evolab@4056c99:OPERATOR_SPREAD_RESULTS.md`; `NEWCOMERS_RESULTS.md`; `LONG_RUN_CLOSING_SUMMARY.md`
+- `Adaptive_Router@21bcb39:RESEARCH_ENDPOINT_2026-09-22.md` "Conditions for reopening"
 
 ## 2. Connections
 
@@ -291,6 +311,22 @@ S-09's original interpretation could not separate, now measured in EvoLab on one
 model only.
 - `evolab@0582758:collective_runs/DISTRIBUTED_INFORMATION_PILOT_20261209_REPORT.md`; `collective_runs/COLLABORATION_REVIEW_PILOT_20261208_REPORT.md`
 
+**Further Router evidence (2026-12-26, D-0044). S-09 stays CONTESTED.** On the
+owner's real bank weeks, whether agreement can be trusted depended on who agreed.
+Observed: of 25 recorded splits settled by a third racer, all 22 settled across
+providers were right. Of 3 settled by one provider's two models, 1 was wrong.
+Observed: two providers also agreed on the same wrong figure (V6 week 23). The
+Router now needs three agreeing answers, from at least two providers, after a
+split. Replayed on the same answers over V7 and V8 (60 weeks), that fixed 6
+weeks and spoiled none.
+Interpretation: this bears on the model-diversity half of the question S-09 left
+open. EvoLab's voters are copies of one model, the case where shared mistakes
+are most expected. It also qualifies the earlier reading that agreement is only
+a check: with enough independent answers it changed what was served. The best
+single racers were right on 58 of the 60 weeks, so it is not shown to beat a
+strong reader. The same-provider count is three.
+- `Adaptive_Router@21bcb39:BANK_WEEKLY_V4_PLAN.md`; `BANK_WEEKLY_V6_PLAN.md`; `BANK_WEEKLY_V7_PLAN.md`; `BANK_WEEKLY_V8_PLAN.md` "Results"
+
 ## 4. Shared open problems
 
 ### S-06 · No difficulty measure fixed before model exposure has been validated against model behaviour
@@ -355,7 +391,7 @@ it. There is still no unit they share.
 - `evolab@dd8a47d:CAUSAL_1_6_DEVELOPMENT_DESIGN.md` "Explicit stopping and resource accounting"
 - `Adaptive_Router@2e46cee:README.md` "Hard jobs"
 
-### S-11 · Error-catching mechanisms are rarely tested on natural errors
+### S-11 · Error-catching mechanisms are rarely tested on natural errors — CONTESTED (2026-12-26)
 Observed (Router): the rule check and holds were shown to work only against
 planted faults (rule probes V9–V32). In the unplanted control runs V33–V35 the
 programs were right and the checks were "NOT TESTED".
@@ -368,6 +404,38 @@ moved to real defects. Neither method alone shows a check's value in use.
 - `Adaptive_Router@a5e0c6b:HANDOFF.md` "The rule-probes line in brief"; `Adaptive_Router@d78b054:FAST_PATH_RULE_PROBES_V19_PLAN.md`
 - `evolab@0582758:collective_runs/COLLABORATION_REVIEW_PILOT_20261208_REPORT.md`; `collective_runs/MAINTENANCE_WORKLOAD_AUDIT_20261209_REPORT.md`
 - Decision: D-0038
+
+**CONTESTED (2026-12-26, D-0043).** The claim that neither line has measured how
+often its checks catch natural errors no longer holds for the Router's answers.
+Observed (Router, real bank data, nothing planted, race-only runs V5 to V8): of
+120 served answers, 107 were right and 13 wrong. The marks caught 12 of the 13;
+one was served wrong and unmarked. 4 right answers were also marked. The runs
+cover 60 distinct weeks and the rules changed between them, so this is
+descriptive.
+It still holds for written programs. The Router's audits were measured on a
+planted fault (65 of 66 weeks caught, against 35 under the old rule) and on
+slips copied from racers; no program written on the bank weeks has been wrong
+in that way. EvoLab has added nothing here.
+Suggested wording, for Peter: "Neither line has measured how often its checks
+catch errors that arise naturally in written programs."
+- `Adaptive_Router@21bcb39:BANK_WEEKLY_V5_PLAN.md` to `BANK_WEEKLY_V8_PLAN.md` "Results"; `AUDIT_ACROSS_PROVIDERS_PLAN.md`; `AUDIT_MATCH_TWO_PLAN.md` "Limits"
+
+### S-12 · A single run hides how much an arm varies between runs
+Observed (EvoLab): the one operator run used as the baseline on seed 20260927
+was the worst of 21 on training fitness (0.0301, median 0.0602). Against it, 4
+of 6 feedback runs looked better. Against the median, 2 of 6 did. With no
+feedback, two model runs on one seed had invalid rates of 88.0% and 25.8%.
+Observed (Router): the race alone, run twice on the same 30 weeks with the same
+settings, served 24 and then 27 right answers (V6, V7).
+Each line has found a partial remedy. EvoLab measured its baseline's spread. The
+Router replays competing rules on the same kept answers.
+Open problem: neither line has a standing rule for how many runs a comparison
+needs. Differences of a few answers between separate runs, such as the Router's
+V3 and V9 (91 and 92 of 92) or EvoLab's single-run pilots, cannot be credited to
+a setting.
+- `evolab@4056c99:OPERATOR_SPREAD_RESULTS.md`; `LONG_RUN_V2_RESULTS.md`
+- `Adaptive_Router@21bcb39:BANK_WEEKLY_V6_PLAN.md`; `BANK_WEEKLY_V7_PLAN.md` "Results"
+- Decision: D-0045
 
 ## 5. Candidate joint experiments
 
@@ -389,3 +457,5 @@ None. The heterogeneous-collective question is on HOLD (D-0007, updated by D-001
   refined. No new entries.
 - 2026-12-11: S-11 added (shared open problem). Evidence added to S-07 and
   S-09. S-02 refined with the Router's shared-fault result.
+- 2026-12-26: S-12 added (shared open problem). S-11 marked CONTESTED. Evidence
+  added to S-07 and S-09, which stay CONTESTED.

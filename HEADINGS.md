@@ -85,3 +85,17 @@ Append-only. Each review scores the previous prediction before writing a new hea
 **Prediction:** By the next review, EvoLab runs its prepared v3 maintenance pilot ($3 cap) and reports official accepted repairs per arm with the secondary diagnostic kept separate.
 
 **What would change it:** EvoLab returns to a synthetic causal task family, or change-signals' read shows step A adopted as code.
+
+## H-007 · 2026-12-26
+
+**Previous prediction (H-006):** EvoLab runs its v3 maintenance pilot ($3 cap). **Scored MISS.** The branch holding it has no commits since 2026-12-10. EvoLab moved on its older evolutionary lab instead, and the Router moved to the owner's bank data. The heading was right that work would turn to real tasks, and wrong about which line would do it first. Record: 1 invalid hit, 3 misses, 1 weak hit, 1 hit.
+
+**Heading:** Interpretation. Both lines have now tested models against cheap code on repeated runs. In both, code or independent checking carried the result: newcomers in EvoLab, an adopted program and cross-provider agreement in the Router. The joint question is narrowing to how well checks work on errors that arise naturally in programs, and to how many runs a comparison needs.
+
+**Basis:** D-0042, D-0043, D-0044, D-0045; S-07, S-09, S-11, S-12.
+
+**Confidence:** Medium. The Router's evidence is on real data across several runs. The EvoLab half comes from work done in the hub's own conversation, so the convergence is weaker than it looks.
+
+**Prediction:** By the next review, the Router commits bank weekly V11 results with 0 wrong answers served unmarked.
+
+**What would change it:** An audit meets a natural program error, or the change-signals read on 2027-01-05 shows models agreeing where no program can be written.
